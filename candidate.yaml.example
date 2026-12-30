@@ -1,0 +1,15 @@
+# Copy to candidate.yaml and fill with truthful details for ATS form auto-fill.
+# Not used until resume PDFs are also configured.
+full_name: ""
+email: ""
+phone: ""
+location: ""
+linkedin: ""
+github: ""
+portfolio: ""
+work_authorization: "Authorized to work in India"
+notice_period: ""
+expected_ctc: ""
+graduation_year: 2027
+college: "Manipal Institute of Technology"
+cgpa: "8.18/10"

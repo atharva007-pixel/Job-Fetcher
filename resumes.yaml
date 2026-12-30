@@ -1,0 +1,12 @@
+# Role-specific resume registry for Abhigyaan Singh (2027 B.Tech IT fresher).
+# Copy your PDFs into the resumes/ folder and list them here.
+# The applier matches each queued job to the best variant by keyword overlap.
+resumes:
+  - name: fullstack_ai
+    family: "Full-Stack JS / AI-RAG"
+    file: "resumes/fullstack_ai.pdf"
+    keywords: ["react", "node.js", "express", "mongodb", "javascript", "typescript", "jwt", "full stack", "vercel", "fastapi", "langchain", "gemini", "rag", "chromadb", "llm", "genai", "flutter", "dart", "rest api"]
+  - name: data_ml
+    family: "Data / ML / Backend SQL"
+    file: "resumes/data_ml.pdf"
+    keywords: ["python", "sql", "impala", "machine learning", "pandas", "xgboost", "lightgbm", "data engineer", "analytics", "mysql", "c++", "churn", "cohort", "data analysis", "scikit-learn"]

@@ -1,0 +1,24 @@
+# Copy to resumes.yaml when your role-specific PDFs are ready.
+# Each entry maps a resume PDF to a role family and matching keywords.
+# Files are resolved relative to the project root.
+resumes:
+  - name: backend_python
+    family: "Python / Backend"
+    file: "resumes/backend_python.pdf"
+    keywords: ["python", "fastapi", "sql", "impala", "mysql", "sqlite", "rest", "backend", "java", "c++"]
+  - name: fullstack_js
+    family: "Full-Stack JS"
+    file: "resumes/fullstack_js.pdf"
+    keywords: ["react", "node.js", "express", "mongodb", "javascript", "typescript", "jwt", "full stack", "vercel"]
+  - name: ai_rag
+    family: "AI / RAG"
+    file: "resumes/ai_rag.pdf"
+    keywords: ["rag", "langchain", "llm", "genai", "gemini", "chromadb", "fastapi", "machine learning", "ai engineer"]
+  - name: flutter_mobile
+    family: "Flutter / Mobile"
+    file: "resumes/flutter_mobile.pdf"
+    keywords: ["flutter", "dart", "android", "mobile", "sqlite", "sms"]
+  - name: data_sql
+    family: "Data / Analytics"
+    file: "resumes/data_sql.pdf"
+    keywords: ["sql", "impala", "cohort", "churn", "data engineer", "analytics", "python", "mysql"]

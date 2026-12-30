@@ -1,0 +1,136 @@
+# Public ATS boards for AI & tech companies hiring in India and/or globally.
+# Format: <slug>: <Display Company Name>
+# Every slug below was live-probed against its public board endpoint.
+greenhouse:
+  anthropic: Anthropic
+  scaleai: Scale AI
+  stripe: Stripe
+  figma: Figma
+  vercel: Vercel
+  databricks: Databricks
+  datadog: Datadog
+  cloudflare: Cloudflare
+  mongodb: MongoDB
+  elastic: Elastic
+  waymo: Waymo
+  block: Block
+  razorpaysoftwareprivatelimited: Razorpay
+  groww: Groww
+  gitlab: GitLab
+  coinbase: Coinbase
+  tcs: TCS
+  braze: Braze
+  duolingo: Duolingo
+  airbnb: Airbnb
+  airtable: Airtable
+  asana: Asana
+  brex: Brex
+  checkr: Checkr
+  circleci: CircleCI
+  clever: Clever
+  dropbox: Dropbox
+  gusto: Gusto
+  instacart: Instacart
+  lyft: Lyft
+  mercury: Mercury
+  newrelic: New Relic
+  okta: Okta
+  pagerduty: PagerDuty
+  pinterest: Pinterest
+  remote: Remote.com
+  robinhood: Robinhood
+  zscaler: Zscaler
+  canonical: Canonical
+  coupang: Coupang
+  agoda: Agoda
+  fivetran: Fivetran
+  grafanalabs: Grafana Labs
+  togetherai: Together AI
+  gleanwork: Glean
+  jfrog: JFrog
+  highradius: HighRadius
+  purestorage: Pure Storage
+  rubrik: Rubrik
+  boxinc: Box
+  digitalocean98: DigitalOcean
+  twilio: Twilio
+  pubmatic: PubMatic
+  celonis: Celonis
+  adyen: Adyen
+  deliveroo: Deliveroo
+  samsara: Samsara
+  qualtrics: Qualtrics
+  sentinellabs: SentinelOne
+  netskope: Netskope
+  zoominfo: ZoomInfo
+  c3iot: C3 AI
+
+lever:
+  meesho: Meesho
+  cred: CRED
+  paytm: Paytm
+  zilliz: Zilliz
+  angellist: AngelList
+  neon: Neon
+  fly: Fly.io
+  outreach: Outreach
+  zerotier: ZeroTier
+
+ashby:
+  openai: OpenAI
+  cohere: Cohere
+  perplexity: Perplexity
+  sierra: Sierra
+  linear: Linear
+  ramp: Ramp
+  notion: Notion
+  snowflake: Snowflake
+  supabase: Supabase
+  modal: Modal
+  langchain: LangChain
+  harvey: Harvey
+  atlan: Atlan
+  spotdraft: SpotDraft
+  plaid: Plaid
+  cognition: Cognition
+  airbyte: Airbyte
+  clickhouse: ClickHouse
+  fireworks: Fireworks AI
+  replit: Replit
+  snyk: Snyk
+  temporal: Temporal
+  webflow: Webflow
+  sarvam: Sarvam AI
+  Tekion: Tekion
+  airwallex: Airwallex
+  checkout.com: Checkout.com
+  cerebras: Cerebras Systems
+  uipath: UiPath
+  sophos: Sophos
+  docker: Docker
+  redis: Redis
+  gainsight: Gainsight
+  plane: Plane
+  hackerone: HackerOne
+  cartesia: Cartesia
+  bureau: Bureau
+  span: SPAN
+  ema: Ema
+
+# Bonus public JSON ATS covering additional India-hiring tech companies
+smartrecruiters:
+  SWIGGY: Swiggy
+  PHONEPELIMITED: PhonePe
+  freshworks: Freshworks
+  Nagarro1: Nagarro
+  ServiceNow: ServiceNow
+  LinkedIn3: LinkedIn
+  T-SystemsICTIndiaPvtLtd1: T-Systems India
+
+# Public Workday CXS endpoints (host already includes tenant + site path)
+workday:
+  postman: "https://postman.wd108.myworkdayjobs.com/wday/cxs/postman/careers/jobs"
+  salesforce: "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+  genpact: "https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpact/External_Careers/jobs"
+  factset: "https://factset.wd108.myworkdayjobs.com/wday/cxs/factset/FactSetCareers/jobs"
+  adobe: "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
