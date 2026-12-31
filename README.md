@@ -1,6 +1,6 @@
-# Personalized SWE & AI Job Fetcher Agent — Abhigyaan Singh
+# Personalized SWE & AI Job Fetcher Agent 
 
-An async Python 3.11+ job fetcher tailored for **Abhigyaan Singh** (B.Tech IT, Manipal Institute of Technology 2027, CGPA 8.18/10; Fresher / New Grad / Junior / SDE-1 / Paid SWE-AI Internships). It aggregates roles from free public APIs and direct company ATS feeds, applies strict deterministic pre-filters before any LLM call, deduplicates via SQLite, scores against Abhigyaan's resume with a local free LLM (or deterministic fallback), and writes formatted Excel reports.
+An async Python 3.11+ job fetcher tailored for ; Fresher / New Grad / Junior / SDE-1 / Paid SWE-AI Internships). It aggregates roles from free public APIs and direct company ATS feeds, applies strict deterministic pre-filters before any LLM call, deduplicates via SQLite, scores against your's resume with a local free LLM (or deterministic fallback), and writes formatted Excel reports.
 
 ## Quick Start
 
@@ -87,7 +87,7 @@ LM_STUDIO_URL=http://localhost:1234/v1
 LM_STUDIO_MODEL=qwen2.5-3b
 ```
 
-`scorer.py` sends each description (truncated to 2,200 characters) with Abhigyaan's full candidate profile to the OpenAI-compatible `/v1/chat/completions` endpoint with `api_key="lm-studio"` and a strict JSON Schema `response_format` returning:
+`scorer.py` sends each description (truncated to 2,200 characters) with  full candidate profile to the OpenAI-compatible `/v1/chat/completions` endpoint with `api_key="lm-studio"` and a strict JSON Schema `response_format` returning:
 
 ```json
 {
